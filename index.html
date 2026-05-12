@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <title>貪吃蛇</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="header">
+      <h1>🐍 貪吃蛇</h1>
+      <div id="score-board">
+        <span id="score-label">分數</span>
+        <span id="score">0</span>
+      </div>
+    </div>
+
+    <div id="game-container">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+      <div id="game-over-overlay" class="hidden">
+        <div id="game-over-box">
+          <h2>遊戲結束</h2>
+          <p>分數: <span id="final-score">0</span></p>
+          <button id="restart-btn">重新開始</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="up-btn" class="ctrl-btn" aria-label="上">▲</button>
+      <div id="controls-middle">
+        <button id="left-btn" class="ctrl-btn" aria-label="左">◄</button>
+        <button id="down-btn" class="ctrl-btn" aria-label="下">▼</button>
+        <button id="right-btn" class="ctrl-btn" aria-label="右">►</button>
+      </div>
+    </div>
+
+    <p id="hint">方向鍵 / 滑動螢幕 控制方向</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
